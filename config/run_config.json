@@ -1,0 +1,8 @@
+{
+  "matlab_release": "R2024a",
+  "random_seed": 1729,
+  "ga": { "population": 200, "generations": 150, "crossover_fraction": 0.8, "mutation_rate": 0.05 },
+  "mcmc": { "iterations": 60000, "burn_in": 20000, "thin": 10, "proposal_scale": 0.15, "chains": 4, "seed": 1729 },
+  "solver": { "name": "ode23t", "RelTol": 1e-6, "AbsTol": 1e-8 },
+  "sensitivity": { "eps_rel": 0.02, "stability_floor": 1e-6 }
+}
